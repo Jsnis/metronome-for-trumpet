@@ -1,0 +1,12 @@
+{
+  "name": "清爽节拍器",
+  "short_name": "节拍器",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef8f8",
+  "theme_color": "#eef8f8",
+  "description": "适合 iPhone 使用的 TM-70 风格节拍器",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
